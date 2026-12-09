@@ -15,7 +15,7 @@ Dos puntos de inserción (plugin outlets), uno bajo el @usuario y otro entre los
 | `custom-user-menu-after-username`  | `user`: el usuario actual; `closeMenu`: cierra el menú. Se muestra dentro de los datos del usuario, bajo el @usuario |
 | `custom-user-menu-after-user-info` | `closeMenu`: cierra el menú (llámalo cuando se siga un enlace dentro de tu conector)                                 |
 
-Otros componentes se insertan con un conector en `javascripts/discourse/connectors/custom-user-menu-after-user-info/<nombre>.gjs`. Sin este fork instalado el conector simplemente no se muestra. El cambio es pequeño para poder proponerlo upstream.
+Otros componentes se insertan con un conector en `javascripts/discourse/connectors/<outlet>/<nombre>.gjs`. Sin este fork instalado el conector simplemente no se muestra. El cambio es pequeño para poder proponerlo upstream.
 
 ## Instalación
 
@@ -35,6 +35,8 @@ Admin → Personalizar → Temas → Componentes → Instalar → Desde un repos
     }
     &__user-info {
     }
+    &__user-info-extra {
+    } // envuelve custom-user-menu-after-username
     &__profile-tab {
     }
   }

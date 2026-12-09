@@ -15,7 +15,7 @@ Two plugin outlets, one under the @username and one between the user info and th
 | `custom-user-menu-after-username`  | `user`: the current user; `closeMenu`: closes the menu. Renders inside the user info, under the @username |
 | `custom-user-menu-after-user-info` | `closeMenu`: closes the menu (call it when a link inside your connector is followed)                      |
 
-Other components render into it with a connector at `javascripts/discourse/connectors/custom-user-menu-after-user-info/<name>.gjs`. Without this fork installed the connector simply never renders. The change is kept small so it can go upstream.
+Other components render into them with a connector at `javascripts/discourse/connectors/<outlet>/<name>.gjs`. Without this fork installed the connector simply never renders. The change is kept small so it can go upstream.
 
 ## Install
 
@@ -35,6 +35,8 @@ Admin → Customize → Themes → Components → Install → From a git reposit
     }
     &__user-info {
     }
+    &__user-info-extra {
+    } // wraps custom-user-menu-after-username
     &__profile-tab {
     }
   }
